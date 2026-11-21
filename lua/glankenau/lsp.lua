@@ -78,6 +78,13 @@ vim.lsp.config('rust_analyzer', {
   capabilities = capabilities,
 })
 
+vim.lsp.config('gopls', {
+  cmd = {'gopls'},
+  filetypes = {'go', 'gomod', 'gowork', 'gotmpl'},
+  root_markers = {'go.work', 'go.mod', '.git'},
+  capabilities = capabilities,
+})
+
 vim.lsp.config('ts_ls', {
     cmd = { 'typescript-language-server', '--stdio' },
     filetypes = { 'typescript', 'typescriptreact', 'javascript', 'javascriptreact' },
@@ -97,5 +104,6 @@ vim.lsp.enable('pylsp')
 vim.lsp.enable('yamlls')
 vim.lsp.enable('solargraph')
 vim.lsp.enable('rust_analyzer')
+vim.lsp.enable('gopls')
 vim.lsp.enable('ts_ls')
 vim.lsp.enable('csharpls')

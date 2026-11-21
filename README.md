@@ -56,6 +56,12 @@ gem install solargraph
 rustup component add rust-analyzer
 ```
 
+#### Go
+
+```sh
+brew install gopls
+```
+
 ### Lazygit
 
 ```sh
