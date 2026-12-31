@@ -1,4 +1,4 @@
-require("glankenau.packer")
+require("lazy").setup(require("glankenau.plugins"))
 require("glankenau.remap")
 require("glankenau.set")
 require("glankenau.harpoon")
